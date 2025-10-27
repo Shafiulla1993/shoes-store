@@ -1,0 +1,33 @@
+{
+  "name": "shoe_store-backend",
+  "version": "1.0.0",
+  "description": "This is online shoes store",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+  "start": "node server.js",
+  "dev": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/Shafiulla1993/shoes-store.git"
+  },
+  "author": "shafiulla1993",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Shafiulla1993/shoes-store/issues"
+  },
+  "homepage": "https://github.com/Shafiulla1993/shoes-store#readme",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
